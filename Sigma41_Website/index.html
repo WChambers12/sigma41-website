@@ -1,0 +1,130 @@
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sigma41 | Exclusive AI Business Development</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      h1, h2, h3, .serif {
+        font-family: 'Cormorant Garamond', serif;
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #84cc16 0%, #2563eb 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .bg-sigma-gradient {
+        background: radial-gradient(circle at top left, #f7fee7, #eff6ff, #ffffff);
+      }
+      @keyframes blob {
+        0% { transform: translate(0px, 0px) scale(1); }
+        33% { transform: translate(30px, -50px) scale(1.1); }
+        66% { transform: translate(-20px, 20px) scale(0.9); }
+        100% { transform: translate(0px, 0px) scale(1); }
+      }
+      .animate-blob {
+        animation: blob 7s infinite alternate;
+      }
+      .animation-delay-2000 {
+        animation-delay: 2s;
+      }
+
+      /* Custom Nav Link Underline Effect */
+      .nav-link {
+        position: relative;
+        color: #1e293b; /* deep charcoal (slate-800) */
+        transition: color 0.3s ease, transform 0.2s ease;
+      }
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background-color: #84cc16; /* lime-500 */
+        transition: width 0.3s ease;
+      }
+      
+      /* Hover interactions only for mouse-capable devices */
+      @media (hover: hover) {
+        .nav-link:hover {
+          color: #84cc16;
+        }
+        .nav-link:hover::after {
+          width: 100%;
+        }
+      }
+
+      /* Simple active state for mobile/touch */
+      .nav-link:active {
+        color: #84cc16;
+        transform: scale(0.98);
+      }
+      .nav-link:active::after {
+        width: 100%;
+        opacity: 0.5;
+      }
+
+      /* CTA Button Centering & Style */
+      .btn-cta-centered {
+        display: flex;
+        justify-content: center;
+        margin-top: 4rem;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        width: 100%;
+      }
+      .btn-professional-green {
+        background-color: #28a745;
+        color: #ffffff;
+        padding: 1.25rem 3rem;
+        border-radius: 9999px;
+        font-weight: 700;
+        font-size: 1.125rem;
+        transition: all 0.3s ease;
+        text-align: center;
+        box-shadow: 0 10px 25px -5px rgba(40, 167, 69, 0.3);
+        text-decoration: none;
+        display: inline-block;
+        max-width: 100%;
+      }
+      .btn-professional-green:hover {
+        background-color: #218838;
+        transform: translateY(-2px) scale(1.02);
+        box-shadow: 0 20px 30px -10px rgba(40, 167, 69, 0.4);
+      }
+      .btn-professional-green:active {
+        transform: translateY(0) scale(0.98);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-sigma-gradient text-slate-900 overflow-x-hidden">
+    <div id="root"></div>
+  </body>
+</html>
